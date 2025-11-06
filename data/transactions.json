@@ -1,0 +1,47 @@
+[
+  {
+    "ID": 9,
+    "Type": "income",
+    "Amount": 100000,
+    "Category": "工资",
+    "Description": "奖金",
+    "Date": "2025-11-05T16:34:35.622023+08:00",
+    "TransactionDate": "2025-11-03T00:00:00+08:00"
+  },
+  {
+    "ID": 10,
+    "Type": "income",
+    "Amount": 1000,
+    "Category": "投资",
+    "Description": "股票",
+    "Date": "2025-11-05T16:40:07.6264161+08:00",
+    "TransactionDate": "2025-11-05T00:00:00+08:00"
+  },
+  {
+    "ID": 11,
+    "Type": "expense",
+    "Amount": 1000,
+    "Category": "餐饮",
+    "Description": "大餐",
+    "Date": "2025-11-05T18:47:43.1596504+08:00",
+    "TransactionDate": "2025-11-05T00:00:00+08:00"
+  },
+  {
+    "ID": 12,
+    "Type": "income",
+    "Amount": 10000,
+    "Category": "工资",
+    "Description": "奖金",
+    "Date": "2025-11-05T19:52:54.5525188+08:00",
+    "TransactionDate": "2025-11-02T00:00:00+08:00"
+  },
+  {
+    "ID": 13,
+    "Type": "expense",
+    "Amount": 20,
+    "Category": "餐饮",
+    "Description": "午餐",
+    "Date": "2025-11-05T20:00:54.652069+08:00",
+    "TransactionDate": "2025-11-05T00:00:00+08:00"
+  }
+]

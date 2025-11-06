@@ -1,0 +1,26 @@
+[
+  {
+    "ID": 6,
+    "Type": "income",
+    "Amount": 10000,
+    "Category": "工资",
+    "Description": "奖金",
+    "Date": "2025-11-04T15:20:16.560635+08:00"
+  },
+  {
+    "ID": 7,
+    "Type": "expense",
+    "Amount": 11,
+    "Category": "餐饮",
+    "Description": "菜",
+    "Date": "2025-11-04T15:20:51.8937838+08:00"
+  },
+  {
+    "ID": 8,
+    "Type": "income",
+    "Amount": 10,
+    "Category": "买菜",
+    "Description": "大葱",
+    "Date": "2025-11-04T16:15:29.4039329+08:00"
+  }
+]
